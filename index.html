@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>card</title>
+        <style>
+            body {
+                margin: 0;
+                background: linear-gradient(to bottom, black, rgb(0, 0, 0));
+                height: 100%;
+                width: 100%;
+                position: fixed;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            @keyframes glow {
+                0% { text-shadow: 0 0 10px cyan; }
+                100% { text-shadow: 0 0 30px magenta; }
+            }
+            @keyframes spin {
+                0% {transform: rotate(0deg);}
+                100% {transform: rotate(360deg);}
+            }
+            @keyframes move{
+                0% {left: 0%; right: 100%; top: 0%; bottom: 100%;}
+                25% {left: 25%; right: 75%; top: 25%; bottom: 75%;}
+                50% {left: 50%; right: 50%; top: 50%; bottom: 50%;}
+                75% {left: 75%; right: 25%; top: 75%; bottom: 25%;}
+                100% {left: 100%; right: 0%; top: 100%; bottom: 0%;}
+            }
+            header {
+                background: linear-gradient(to right, lightblue, yellow);
+                position: left 0;
+                color: black;
+                align-items: flex-end;
+                text-decoration: double underline;
+                animation: glow 3s infinite alternate;
+                animation: spin 3s linear infinite;
+                height: 100%;
+            }
+            header:hover {
+                background: linear-gradient(to right, yellow, lightblue);
+                color: rgb(255, 255, 255);
+            }
+            nav {
+                color: rgb(0, 217, 255);
+                text-align: center;
+                position: left 10px;
+            }
+            nav a {
+                color: gold;
+                text-align: center;
+                position: left 10px;
+            }
+            nav a:hover {
+                color: gold;
+                text-align: center;
+                position: left 10px;
+            }
+            main {
+                background: linear-gradient(circle, black, black);
+                color: rgb(255, 255, 255);
+                align-items: center;
+                position: left 10px;
+            }
+            .content {
+                background: linear-gradient(to bottom, black, black);
+                width: 60%;
+                height: 20%;
+                text-align: center;
+                align-items: flex;
+                background: linear-gradient(circle, rgb(255, 0, 0), yellow, black);
+                border-radius: 50px;
+                box-shadow: 100 100 100px white;
+                transition: transform 0.5s, box-shadow 0.5s;
+            }
+            .content:hover {
+                transform: scale(1.2) rotate(360deg);
+                box-shadow:150 150 150px gold;
+            }
+            h3 {
+                font-size: 70px;
+                text-shadow: 50 50 50px cyan;
+                animation: glow 6s infinite alternate;
+            }
+            p {
+                font-size: 20px;
+                text-shadow: 50 50 50px rgb(255, 0, 251);
+                animation: glow 4s infinite alternate;
+            }
+            footer {
+                position: fixed;
+                background-color:aqua;
+                border-radius: 50px;
+                background-color:rgb(0, 217, 255);
+                color: rgb(0, 0, 0);
+                text-align: center;
+                animation: move 7s linear infinite;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1> HELLLOOOOO EVERYONE</h1>
+            <nav>
+                <h1>this</h1>
+                <h1>is</h1>
+                <h1>info</h1>
+                <h1>about</h1>
+                <h1>me</h1>
+            </nav>
+        </header>
+        <main>
+            <div class="content">
+                <h3>my name is matvei</h3>
+                <p>i really enjoy codding</p>
+                <h3>i am learning web development</h3>
+            </div>
+        </main>
+        <footer>
+            <p>PABLO</p>
+        </footer>
+</html>
